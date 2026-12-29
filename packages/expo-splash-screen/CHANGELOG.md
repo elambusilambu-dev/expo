@@ -1,5 +1,13 @@
 # Changelog
 
+## 59.0.6
+
+### Patch Changes
+
+- Updated dependencies.
+  - @expo/config-plugins@59.0.5
+  - @expo/image-utils@0.13.2
+
 ## 59.0.5
 
 ### Patch Changes
